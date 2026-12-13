@@ -1,0 +1,120 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "employeeCode": "EMP001",
+      "name": "Rahul Patel",
+      "email": "rahul.patel@example.com",
+      "phone": "9876543210",
+      "age": 28,
+      "address": "Rajkot, Gujarat",
+      "department": "Engineering",
+      "designation": "Software Developer",
+      "salary": 45000,
+      "joiningDate": "2024-02-12",
+      "status": "Active"
+    },
+    {
+      "id": "2",
+      "employeeCode": "EMP002",
+      "name": "Priya Shah",
+      "email": "priya.shah@example.com",
+      "phone": "9876543211",
+      "age": 26,
+      "address": "Ahmedabad, Gujarat",
+      "department": "Human Resources",
+      "designation": "HR Executive",
+      "salary": 38000,
+      "joiningDate": "2023-11-05",
+      "status": "Active"
+    },
+    {
+      "id": "3",
+      "employeeCode": "EMP003",
+      "name": "Amit Joshi",
+      "email": "amit.joshi@example.com",
+      "phone": "9876543212",
+      "age": 31,
+      "address": "Rajkot, Gujarat",
+      "department": "Sales",
+      "designation": "Sales Manager",
+      "salary": 52000,
+      "joiningDate": "2022-07-18",
+      "status": "Active"
+    },
+    {
+      "id": "4",
+      "employeeCode": "EMP004",
+      "name": "Neha Desai",
+      "email": "neha.desai@example.com",
+      "phone": "9876543213",
+      "age": 25,
+      "address": "Surat, Gujarat",
+      "department": "Design",
+      "designation": "UI Designer",
+      "salary": 41000,
+      "joiningDate": "2024-05-20",
+      "status": "Inactive"
+    },
+    {
+      "id": "5",
+      "employeeCode": "EMP005",
+      "name": "Karan Mehta",
+      "email": "karan.mehta@example.com",
+      "phone": "9876543214",
+      "age": 29,
+      "address": "Vadodara, Gujarat",
+      "department": "Engineering",
+      "designation": "Backend Developer",
+      "salary": 48000,
+      "joiningDate": "2023-03-15",
+      "status": "Active"
+    },
+    {
+      "id": "6",
+      "employeeCode": "EMP006",
+      "name": "Mira Trivedi",
+      "email": "mira.trivedi@example.com",
+      "phone": "9876543215",
+      "age": 27,
+      "address": "Rajkot, Gujarat",
+      "department": "Finance",
+      "designation": "Accountant",
+      "salary": 36000,
+      "joiningDate": "2024-01-08",
+      "status": "On Leave"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Complete dashboard UI",
+      "description": "Finish the admin dashboard interface and responsive layout.",
+      "employeeId": "1",
+      "priority": "High",
+      "assignDate": "2026-12-10",
+      "dueDate": "2026-12-18",
+      "status": "Working"
+    },
+    {
+      "id": "2",
+      "title": "Prepare monthly sales report",
+      "description": "Collect and prepare the monthly sales report.",
+      "employeeId": "3",
+      "priority": "Medium",
+      "assignDate": "2026-12-11",
+      "dueDate": "2026-12-20",
+      "status": "Pending"
+    },
+    {
+      "id": "3",
+      "title": "Update employee records",
+      "description": "Review and update employee information.",
+      "employeeId": "2",
+      "priority": "Low",
+      "assignDate": "2026-12-08",
+      "dueDate": "2026-12-14",
+      "status": "Completed"
+    }
+  ]
+}
